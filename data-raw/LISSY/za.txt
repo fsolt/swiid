@@ -1,7 +1,7 @@
-From: <postbox@lisdatacenter.org>
-Subject: job 1461325 za
-Date: March 31, 2026 at 10:59:33 AM CDT
-To: <fsolt@mac.com>
+From: postbox@lisdatacenter.org
+Subject: job 1506267 za
+Date: September 27, 2026 at 10:21:15 AM CDT
+To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
                                                                         Use of the data in the LUXEMBOURG INCOME STUDY DATABASES is governed by regulations which do not allow copying or further distribution of the survey microdata.                                                     
@@ -18,7 +18,10 @@ Please consult our web site for more information at WWW.LISDATACENTER.O
 > 
 > 
 > 
-> options(echo = FALSE, encoding = "UTF-8")
+> options(
++  echo = FALSE, 
++  encoding = "UTF-8"
++ )
 Loading required package: readstata13
 > 
 > options(error = expression(q('no')))
@@ -239,11 +242,11 @@ za15h,disp_sqrt,0.6234,0.0232,120
 za15h,disp_pc,0.6746,0.0226,120
 za15h,disp_oecdm,0.6378,0.0226,120
 za15h,disp_ae,0.6515,0.0223,120
-za15h,con_hh,0.6031,0.0131,120
-za15h,con_sqrt,0.6076,0.01,120
-za15h,con_pc,0.6644,0.0151,120
-za15h,con_oecdm,0.6236,0.0113,120
-za15h,con_ae,0.6389,0.012,120
+za15h,con_hh,0.6002,0.0122,120
+za15h,con_sqrt,0.6118,0.0096,120
+za15h,con_pc,0.669,0.014,120
+za15h,con_oecdm,0.6283,0.0105,120
+za15h,con_ae,0.6437,0.0111,120
 [1] "Loading dataset za17h..."
 za17h,market_hh,0.6937,0.0069,120
 za17h,market_sqrt,0.707,0.0061,120
@@ -260,14 +263,35 @@ za17h,disp_sqrt,0.6163,0.0082,120
 za17h,disp_pc,0.6693,0.0078,120
 za17h,disp_oecdm,0.6306,0.0071,120
 za17h,disp_ae,0.645,0.008,120
-za17h,con_hh,0.6164,0.0075,120
-za17h,con_sqrt,0.6225,0.0063,120
-za17h,con_pc,0.67,0.0067,120
-za17h,con_oecdm,0.6374,0.007,120
-za17h,con_ae,0.6498,0.0068,120
+za17h,con_hh,0.6123,0.007,120
+za17h,con_sqrt,0.6251,0.0059,120
+za17h,con_pc,0.6731,0.0063,120
+za17h,con_oecdm,0.6401,0.0067,120
+za17h,con_ae,0.6527,0.0064,120
+[1] "Loading dataset za23h..."
+za23h,market_hh,0.7082,0.0041,100
+za23h,market_sqrt,0.708,0.004,100
+za23h,market_pc,0.7344,0.0039,100
+za23h,market_oecdm,0.7166,0.0038,100
+za23h,market_ae,0.723,0.0035,100
+za23h,gross_hh,0.6418,0.0044,100
+za23h,gross_sqrt,0.6311,0.0045,100
+za23h,gross_pc,0.668,0.0041,100
+za23h,gross_oecdm,0.6426,0.0045,100
+za23h,gross_ae,0.6519,0.0044,100
+za23h,disp_hh,0.632,0.0045,100
+za23h,disp_sqrt,0.6201,0.005,100
+za23h,disp_pc,0.6585,0.0038,100
+za23h,disp_oecdm,0.6318,0.0048,100
+za23h,disp_ae,0.6416,0.0049,100
+za23h,con_hh,0.5311,0.0033,100
+za23h,con_sqrt,0.5312,0.0037,100
+za23h,con_pc,0.585,0.0035,100
+za23h,con_oecdm,0.5473,0.0041,100
+za23h,con_ae,0.5612,0.0038,100
 > 
 > proc.time()
    user  system elapsed 
- 44.094   0.314  45.461 
+ 60.870   0.529  62.702 
 
 

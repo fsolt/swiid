@@ -1,7 +1,7 @@
-From: <postbox@lisdatacenter.org>
-Subject: job 1461260 uk
-Date: March 31, 2026 at 9:39:29 AM CDT
-To: <fsolt@mac.com>
+From: postbox@lisdatacenter.org
+Subject: job 1506216 uk
+Date: September 27, 2026 at 5:59:43 PM CDT
+To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
                                                                         Use of the data in the LUXEMBOURG INCOME STUDY DATABASES is governed by regulations which do not allow copying or further distribution of the survey microdata.                                                     
@@ -18,7 +18,10 @@ Please consult our web site for more information at WWW.LISDATACENTER.O
 > 
 > 
 > 
-> options(echo = FALSE, encoding = "UTF-8")
+> options(
++  echo = FALSE, 
++  encoding = "UTF-8"
++ )
 Loading required package: readstata13
 > 
 > options(error = expression(q('no')))
@@ -1294,9 +1297,72 @@ uk21h,con_sqrt,NaN,NA,110
 uk21h,con_pc,NaN,NA,110
 uk21h,con_oecdm,NaN,NA,110
 uk21h,con_ae,NaN,NA,110
+[1] "Loading dataset uk22h..."
+uk22h,market_hh,0.6012,0.0032,110
+uk22h,market_sqrt,0.5349,0.0035,110
+uk22h,market_pc,0.5541,0.0033,110
+uk22h,market_oecdm,0.5364,0.0032,110
+uk22h,market_ae,0.5414,0.0033,110
+uk22h,gross_hh,0.4136,0.0025,110
+uk22h,gross_sqrt,0.3642,0.0025,110
+uk22h,gross_pc,0.3768,0.0026,110
+uk22h,gross_oecdm,0.3612,0.0029,110
+uk22h,gross_ae,0.3636,0.003,110
+uk22h,disp_hh,0.3716,0.0028,110
+uk22h,disp_sqrt,0.3205,0.0029,110
+uk22h,disp_pc,0.3398,0.0028,110
+uk22h,disp_oecdm,0.3167,0.0031,110
+uk22h,disp_ae,0.3213,0.0028,110
+uk22h,con_hh,NaN,NA,110
+uk22h,con_sqrt,NaN,NA,110
+uk22h,con_pc,NaN,NA,110
+uk22h,con_oecdm,NaN,NA,110
+uk22h,con_ae,NaN,NA,110
+[1] "Loading dataset uk23h..."
+uk23h,market_hh,0.6017,0.0034,110
+uk23h,market_sqrt,0.5328,0.0041,110
+uk23h,market_pc,0.5501,0.0037,110
+uk23h,market_oecdm,0.5331,0.0039,110
+uk23h,market_ae,0.5378,0.004,110
+uk23h,gross_hh,0.4092,0.0032,110
+uk23h,gross_sqrt,0.3597,0.0034,110
+uk23h,gross_pc,0.3715,0.0034,110
+uk23h,gross_oecdm,0.3549,0.0036,110
+uk23h,gross_ae,0.3576,0.0038,110
+uk23h,disp_hh,0.3681,0.0034,110
+uk23h,disp_sqrt,0.317,0.0037,110
+uk23h,disp_pc,0.3356,0.0029,110
+uk23h,disp_oecdm,0.3117,0.0034,110
+uk23h,disp_ae,0.3165,0.0034,110
+uk23h,con_hh,NaN,NA,110
+uk23h,con_sqrt,NaN,NA,110
+uk23h,con_pc,NaN,NA,110
+uk23h,con_oecdm,NaN,NA,110
+uk23h,con_ae,NaN,NA,110
+[1] "Loading dataset uk24h..."
+uk24h,market_hh,0.5893,0.004,110
+uk24h,market_sqrt,0.5182,0.0044,110
+uk24h,market_pc,0.5381,0.0035,110
+uk24h,market_oecdm,0.5196,0.0044,110
+uk24h,market_ae,0.5248,0.0037,110
+uk24h,gross_hh,0.3942,0.0028,110
+uk24h,gross_sqrt,0.3406,0.0037,110
+uk24h,gross_pc,0.3559,0.0036,110
+uk24h,gross_oecdm,0.3372,0.0035,110
+uk24h,gross_ae,0.3405,0.0037,110
+uk24h,disp_hh,0.3545,0.0026,110
+uk24h,disp_sqrt,0.2984,0.0031,110
+uk24h,disp_pc,0.3208,0.003,110
+uk24h,disp_oecdm,0.2943,0.0032,110
+uk24h,disp_ae,0.2999,0.0034,110
+uk24h,con_hh,NaN,NA,110
+uk24h,con_sqrt,NaN,NA,110
+uk24h,con_pc,NaN,NA,110
+uk24h,con_oecdm,NaN,NA,110
+uk24h,con_ae,NaN,NA,110
 > 
 > proc.time()
    user  system elapsed 
-726.719   1.310 737.058 
+793.891   1.288 800.768 
 
 

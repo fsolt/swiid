@@ -1,7 +1,7 @@
-From: <postbox@lisdatacenter.org>
-Subject: job 1461318 ru
-Date: March 31, 2026 at 11:02:14 AM CDT
-To: <fsolt@mac.com>
+From: postbox@lisdatacenter.org
+Subject: job 1506262 ru
+Date: September 27, 2026 at 7:04:24 PM CDT
+To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
                                                                         Use of the data in the LUXEMBOURG INCOME STUDY DATABASES is governed by regulations which do not allow copying or further distribution of the survey microdata.                                                     
@@ -18,7 +18,10 @@ Please consult our web site for more information at WWW.LISDATACENTER.O
 > 
 > 
 > 
-> options(echo = FALSE, encoding = "UTF-8")
+> options(
++  echo = FALSE, 
++  encoding = "UTF-8"
++ )
 Loading required package: readstata13
 > 
 > options(error = expression(q('no')))
@@ -478,6 +481,6 @@ ru22h,con_ae,NaN,NA,120
 > 
 > proc.time()
    user  system elapsed 
-692.431   2.832 702.708 
+736.078   2.955 744.603 
 
 

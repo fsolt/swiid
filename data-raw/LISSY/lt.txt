@@ -1,7 +1,7 @@
-From: <postbox@lisdatacenter.org>
-Subject: job 1461304 lt
-Date: March 31, 2026 at 10:25:39 AM CDT
-To: <fsolt@mac.com>
+From: postbox@lisdatacenter.org
+Subject: job 1506245 lt
+Date: September 27, 2026 at 9:51:37 AM CDT
+To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
                                                                         Use of the data in the LUXEMBOURG INCOME STUDY DATABASES is governed by regulations which do not allow copying or further distribution of the survey microdata.                                                     
@@ -18,7 +18,10 @@ Please consult our web site for more information at WWW.LISDATACENTER.O
 > 
 > 
 > 
-> options(echo = FALSE, encoding = "UTF-8")
+> options(
++  echo = FALSE, 
++  encoding = "UTF-8"
++ )
 Loading required package: readstata13
 > 
 > options(error = expression(q('no')))
@@ -433,9 +436,51 @@ lt21h,con_sqrt,NaN,NA,110
 lt21h,con_pc,NaN,NA,110
 lt21h,con_oecdm,NaN,NA,110
 lt21h,con_ae,NaN,NA,110
+[1] "Loading dataset lt22h..."
+lt22h,market_hh,0.5934,0.0072,110
+lt22h,market_sqrt,0.5159,0.0068,110
+lt22h,market_pc,0.5377,0.0069,110
+lt22h,market_oecdm,0.5161,0.0064,110
+lt22h,market_ae,0.5219,0.0063,110
+lt22h,gross_hh,0.4743,0.0049,110
+lt22h,gross_sqrt,0.4005,0.0056,110
+lt22h,gross_pc,0.4056,0.0066,110
+lt22h,gross_oecdm,0.3973,0.0072,110
+lt22h,gross_ae,0.3969,0.0061,110
+lt22h,disp_hh,0.4339,0.0061,110
+lt22h,disp_sqrt,0.3599,0.0064,110
+lt22h,disp_pc,0.3656,0.0077,110
+lt22h,disp_oecdm,0.3557,0.0063,110
+lt22h,disp_ae,0.355,0.007,110
+lt22h,con_hh,NaN,NA,110
+lt22h,con_sqrt,NaN,NA,110
+lt22h,con_pc,NaN,NA,110
+lt22h,con_oecdm,NaN,NA,110
+lt22h,con_ae,NaN,NA,110
+[1] "Loading dataset lt23h..."
+lt23h,market_hh,0.5878,0.0065,110
+lt23h,market_sqrt,0.5069,0.0061,110
+lt23h,market_pc,0.5282,0.006,110
+lt23h,market_oecdm,0.5079,0.0078,110
+lt23h,market_ae,0.513,0.0069,110
+lt23h,gross_hh,0.4671,0.0055,110
+lt23h,gross_sqrt,0.3934,0.0052,110
+lt23h,gross_pc,0.399,0.0061,110
+lt23h,gross_oecdm,0.3914,0.0048,110
+lt23h,gross_ae,0.3906,0.0054,110
+lt23h,disp_hh,0.4251,0.0066,110
+lt23h,disp_sqrt,0.3535,0.0061,110
+lt23h,disp_pc,0.3597,0.0061,110
+lt23h,disp_oecdm,0.3506,0.0054,110
+lt23h,disp_ae,0.3495,0.0059,110
+lt23h,con_hh,NaN,NA,110
+lt23h,con_sqrt,NaN,NA,110
+lt23h,con_pc,NaN,NA,110
+lt23h,con_oecdm,NaN,NA,110
+lt23h,con_ae,NaN,NA,110
 > 
 > proc.time()
    user  system elapsed 
-109.148   0.302 168.753 
+114.874   0.219 117.534 
 
 

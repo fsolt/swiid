@@ -1,7 +1,7 @@
-From: <postbox@lisdatacenter.org>
-Subject: job 1461263 be
-Date: March 31, 2026 at 9:38:04 AM CDT
-To: <fsolt@mac.com>
+From: postbox@lisdatacenter.org
+Subject: job 1506219 be
+Date: September 27, 2026 at 5:52:30 PM CDT
+To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
                                                                         Use of the data in the LUXEMBOURG INCOME STUDY DATABASES is governed by regulations which do not allow copying or further distribution of the survey microdata.                                                     
@@ -18,7 +18,10 @@ Please consult our web site for more information at WWW.LISDATACENTER.O
 > 
 > 
 > 
-> options(echo = FALSE, encoding = "UTF-8")
+> options(
++  echo = FALSE, 
++  encoding = "UTF-8"
++ )
 Loading required package: readstata13
 > 
 > options(error = expression(q('no')))
@@ -602,92 +605,155 @@ be17h,con_pc,NaN,NA,100
 be17h,con_oecdm,NaN,NA,100
 be17h,con_ae,NaN,NA,100
 [1] "Loading dataset be18h..."
-be18h,market_hh,0.5891,0.0048,100
-be18h,market_sqrt,0.4937,0.0051,100
-be18h,market_pc,0.5177,0.0051,100
-be18h,market_oecdm,0.4949,0.0058,100
-be18h,market_ae,0.501,0.0051,100
-be18h,gross_hh,0.3979,0.0034,100
-be18h,gross_sqrt,0.3247,0.0035,100
-be18h,gross_pc,0.3341,0.004,100
-be18h,gross_oecdm,0.3209,0.0033,100
-be18h,gross_ae,0.3215,0.0044,100
-be18h,disp_hh,0.3407,0.0032,100
-be18h,disp_sqrt,0.2581,0.0037,100
-be18h,disp_pc,0.2752,0.0047,100
-be18h,disp_oecdm,0.2534,0.0035,100
-be18h,disp_ae,0.2555,0.0037,100
+be18h,market_hh,0.5898,0.0048,100
+be18h,market_sqrt,0.494,0.005,100
+be18h,market_pc,0.5174,0.0052,100
+be18h,market_oecdm,0.495,0.0061,100
+be18h,market_ae,0.501,0.0052,100
+be18h,gross_hh,0.3982,0.0034,100
+be18h,gross_sqrt,0.3244,0.0036,100
+be18h,gross_pc,0.3331,0.004,100
+be18h,gross_oecdm,0.3204,0.0033,100
+be18h,gross_ae,0.3208,0.0045,100
+be18h,disp_hh,0.3413,0.0033,100
+be18h,disp_sqrt,0.2583,0.0037,100
+be18h,disp_pc,0.2744,0.0048,100
+be18h,disp_oecdm,0.2532,0.0036,100
+be18h,disp_ae,0.2551,0.0037,100
 be18h,con_hh,NaN,NA,100
 be18h,con_sqrt,NaN,NA,100
 be18h,con_pc,NaN,NA,100
 be18h,con_oecdm,NaN,NA,100
 be18h,con_ae,NaN,NA,100
 [1] "Loading dataset be19h..."
-be19h,market_hh,0.5882,0.0052,100
-be19h,market_sqrt,0.4921,0.0049,100
-be19h,market_pc,0.5168,0.0047,100
-be19h,market_oecdm,0.493,0.0048,100
-be19h,market_ae,0.4997,0.0054,100
-be19h,gross_hh,0.3998,0.0034,100
-be19h,gross_sqrt,0.3246,0.0036,100
-be19h,gross_pc,0.3336,0.0048,100
-be19h,gross_oecdm,0.3202,0.0037,100
-be19h,gross_ae,0.321,0.0037,100
-be19h,disp_hh,0.3481,0.0034,100
-be19h,disp_sqrt,0.2619,0.0033,100
-be19h,disp_pc,0.2754,0.0045,100
-be19h,disp_oecdm,0.256,0.0035,100
-be19h,disp_ae,0.2572,0.0037,100
+be19h,market_hh,0.5893,0.0053,100
+be19h,market_sqrt,0.4925,0.0051,100
+be19h,market_pc,0.5168,0.0048,100
+be19h,market_oecdm,0.4932,0.0049,100
+be19h,market_ae,0.4997,0.0055,100
+be19h,gross_hh,0.4006,0.0035,100
+be19h,gross_sqrt,0.3247,0.0037,100
+be19h,gross_pc,0.3328,0.0049,100
+be19h,gross_oecdm,0.3198,0.0038,100
+be19h,gross_ae,0.3203,0.0038,100
+be19h,disp_hh,0.3488,0.0035,100
+be19h,disp_sqrt,0.262,0.0033,100
+be19h,disp_pc,0.2744,0.0044,100
+be19h,disp_oecdm,0.2554,0.0035,100
+be19h,disp_ae,0.2564,0.0036,100
 be19h,con_hh,NaN,NA,100
 be19h,con_sqrt,NaN,NA,100
 be19h,con_pc,NaN,NA,100
 be19h,con_oecdm,NaN,NA,100
 be19h,con_ae,NaN,NA,100
 [1] "Loading dataset be20h..."
-be20h,market_hh,0.5915,0.0047,100
-be20h,market_sqrt,0.4948,0.0051,100
-be20h,market_pc,0.5183,0.0054,100
-be20h,market_oecdm,0.4959,0.0043,100
-be20h,market_ae,0.502,0.0054,100
-be20h,gross_hh,0.3886,0.0038,100
-be20h,gross_sqrt,0.3117,0.004,100
-be20h,gross_pc,0.3202,0.0041,100
-be20h,gross_oecdm,0.3077,0.0038,100
-be20h,gross_ae,0.3078,0.0039,100
-be20h,disp_hh,0.3336,0.0037,100
-be20h,disp_sqrt,0.2471,0.0038,100
-be20h,disp_pc,0.2618,0.0037,100
-be20h,disp_oecdm,0.242,0.0037,100
-be20h,disp_ae,0.2431,0.0041,100
+be20h,market_hh,0.5931,0.0048,100
+be20h,market_sqrt,0.4967,0.005,100
+be20h,market_pc,0.5197,0.0055,100
+be20h,market_oecdm,0.4976,0.0043,100
+be20h,market_ae,0.5036,0.0054,100
+be20h,gross_hh,0.3894,0.0039,100
+be20h,gross_sqrt,0.3123,0.0042,100
+be20h,gross_pc,0.3201,0.0043,100
+be20h,gross_oecdm,0.3079,0.0039,100
+be20h,gross_ae,0.3079,0.004,100
+be20h,disp_hh,0.3344,0.0038,100
+be20h,disp_sqrt,0.2475,0.004,100
+be20h,disp_pc,0.2613,0.0037,100
+be20h,disp_oecdm,0.2419,0.0039,100
+be20h,disp_ae,0.2428,0.0044,100
 be20h,con_hh,NaN,NA,100
 be20h,con_sqrt,NaN,NA,100
 be20h,con_pc,NaN,NA,100
 be20h,con_oecdm,NaN,NA,100
 be20h,con_ae,NaN,NA,100
 [1] "Loading dataset be21h..."
-be21h,market_hh,0.5827,0.0046,100
-be21h,market_sqrt,0.4864,0.0053,100
-be21h,market_pc,0.5102,0.0056,100
-be21h,market_oecdm,0.487,0.0057,100
-be21h,market_ae,0.4933,0.0059,100
-be21h,gross_hh,0.3913,0.0038,100
-be21h,gross_sqrt,0.315,0.0039,100
-be21h,gross_pc,0.3233,0.0041,100
-be21h,gross_oecdm,0.3112,0.0036,100
-be21h,gross_ae,0.3114,0.0037,100
-be21h,disp_hh,0.3409,0.0034,100
-be21h,disp_sqrt,0.2546,0.0042,100
-be21h,disp_pc,0.2682,0.004,100
-be21h,disp_oecdm,0.2496,0.0035,100
-be21h,disp_ae,0.2504,0.0038,100
+be21h,market_hh,0.5822,0.0047,100
+be21h,market_sqrt,0.486,0.0054,100
+be21h,market_pc,0.5095,0.0054,100
+be21h,market_oecdm,0.4865,0.0059,100
+be21h,market_ae,0.4927,0.0061,100
+be21h,gross_hh,0.3897,0.0037,100
+be21h,gross_sqrt,0.3132,0.0038,100
+be21h,gross_pc,0.3212,0.0042,100
+be21h,gross_oecdm,0.3093,0.0035,100
+be21h,gross_ae,0.3093,0.0035,100
+be21h,disp_hh,0.3396,0.0033,100
+be21h,disp_sqrt,0.2532,0.0041,100
+be21h,disp_pc,0.2661,0.0039,100
+be21h,disp_oecdm,0.2477,0.0036,100
+be21h,disp_ae,0.2485,0.0038,100
 be21h,con_hh,NaN,NA,100
 be21h,con_sqrt,NaN,NA,100
 be21h,con_pc,NaN,NA,100
 be21h,con_oecdm,NaN,NA,100
 be21h,con_ae,NaN,NA,100
+[1] "Loading dataset be22h..."
+be22h,market_hh,0.5863,0.005,100
+be22h,market_sqrt,0.4869,0.0068,100
+be22h,market_pc,0.5113,0.0065,100
+be22h,market_oecdm,0.4876,0.0057,100
+be22h,market_ae,0.4942,0.0061,100
+be22h,gross_hh,0.3902,0.0039,100
+be22h,gross_sqrt,0.3132,0.0046,100
+be22h,gross_pc,0.3219,0.005,100
+be22h,gross_oecdm,0.3089,0.0047,100
+be22h,gross_ae,0.3094,0.004,100
+be22h,disp_hh,0.3371,0.0043,100
+be22h,disp_sqrt,0.2496,0.0053,100
+be22h,disp_pc,0.265,0.0048,100
+be22h,disp_oecdm,0.2441,0.0048,100
+be22h,disp_ae,0.2457,0.0048,100
+be22h,con_hh,NaN,NA,100
+be22h,con_sqrt,NaN,NA,100
+be22h,con_pc,NaN,NA,100
+be22h,con_oecdm,NaN,NA,100
+be22h,con_ae,NaN,NA,100
+[1] "Loading dataset be23h..."
+be23h,market_hh,0.5876,0.0057,100
+be23h,market_sqrt,0.4906,0.0057,100
+be23h,market_pc,0.5141,0.0064,100
+be23h,market_oecdm,0.4903,0.0064,100
+be23h,market_ae,0.4968,0.0056,100
+be23h,gross_hh,0.3911,0.0042,100
+be23h,gross_sqrt,0.3168,0.0044,100
+be23h,gross_pc,0.3259,0.0047,100
+be23h,gross_oecdm,0.3119,0.0053,100
+be23h,gross_ae,0.3127,0.0048,100
+be23h,disp_hh,0.3381,0.0051,100
+be23h,disp_sqrt,0.2528,0.0049,100
+be23h,disp_pc,0.2681,0.0057,100
+be23h,disp_oecdm,0.2469,0.0048,100
+be23h,disp_ae,0.2486,0.0052,100
+be23h,con_hh,NaN,NA,100
+be23h,con_sqrt,NaN,NA,100
+be23h,con_pc,NaN,NA,100
+be23h,con_oecdm,NaN,NA,100
+be23h,con_ae,NaN,NA,100
+[1] "Loading dataset be24h..."
+be24h,market_hh,0.5826,0.0054,100
+be24h,market_sqrt,0.4852,0.0065,100
+be24h,market_pc,0.507,0.0051,100
+be24h,market_oecdm,0.4843,0.0057,100
+be24h,market_ae,0.4902,0.0058,100
+be24h,gross_hh,0.3828,0.0041,100
+be24h,gross_sqrt,0.3089,0.0052,100
+be24h,gross_pc,0.3176,0.0056,100
+be24h,gross_oecdm,0.3032,0.0042,100
+be24h,gross_ae,0.3038,0.0047,100
+be24h,disp_hh,0.3285,0.0042,100
+be24h,disp_sqrt,0.2432,0.0046,100
+be24h,disp_pc,0.2592,0.0042,100
+be24h,disp_oecdm,0.2361,0.0042,100
+be24h,disp_ae,0.2381,0.0043,100
+be24h,con_hh,NaN,NA,100
+be24h,con_sqrt,NaN,NA,100
+be24h,con_pc,NaN,NA,100
+be24h,con_oecdm,NaN,NA,100
+be24h,con_ae,NaN,NA,100
 > 
 > proc.time()
    user  system elapsed 
-200.645   0.382 292.344 
+217.679   0.346 220.178 
 
 
