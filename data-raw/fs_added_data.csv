@@ -478,6 +478,7 @@ China,2020,0.468,,disp,pc,,NBS disp pc 1,National Bureau of Statistics 2022,"""1
 China,2021,0.466,,disp,pc,,NBS disp pc 1,National Bureau of Statistics 2024,"""1-4""",https://www.stats.gov.cn/sj/ndsj/2023/html/E01-04.jpg
 China,2022,0.467,,disp,pc,,NBS disp pc 1,National Bureau of Statistics 2024,"""1-4""",https://www.stats.gov.cn/sj/ndsj/2023/html/E01-04.jpg
 China,2023,0.465,,disp,pc,,NBS disp pc 1,National Bureau of Statistics 2024,"""1-4""",https://www.stats.gov.cn/sj/ndsj/2024/html/E01-04.jpg
+China,2024,0.465,,disp,pc,,NBS disp pc 1,National Bureau of Statistics 2024,"""1-4""",https://www.stats.gov.cn/sj/ndsj/2025/html/E01-04.jpg
 Colombia,1972,0.618,,gross,pc,FALSE,Altimir1987 Colombia gross pc 1,Altimir 1987,154,https://doi.org/10.1111/j.1475-4991.1987.tb00667.x
 Colombia,1972,0.607,,gross,pc,FALSE,Altimir1987 Colombia gross pc 2,Altimir 1987,154,https://doi.org/10.1111/j.1475-4991.1987.tb00667.x
 Colombia,1978,0.545,,disp,hh,,WorldBank1994 Colombia disp hh,World Bank 1994 ,229,https://web.archive.org/web/20180427221719/http://documents.worldbank.org/curated/en/853931468019216759/pdf/1375710SPANISH.pdf
@@ -2203,6 +2204,8 @@ Puerto Rico,2019,0.5509,0.0069,gross,hh,TRUE,USCB Puerto Rico gross hh,U.S. Cens
 Puerto Rico,2021,0.5423,0.0074,gross,hh,TRUE,USCB Puerto Rico gross hh,U.S. Census Bureau,,https://data.census.gov/table?q=gini+Puerto+Rico+2021&tid=ACSDT1Y2021.B19083
 Puerto Rico,2022,0.5477,0.0083,gross,hh,TRUE,USCB Puerto Rico gross hh,U.S. Census Bureau,,https://data.census.gov/table/ACSDT1Y2022.B19083?q=gini Puerto Rico 2022
 Puerto Rico,2023,0.5483,0.0094,gross,hh,TRUE,USCB Puerto Rico gross hh,U.S. Census Bureau,,https://data.census.gov/table?q=gini+Puerto+Rico+2023
+Puerto Rico,2024,0.5338,0.0094,gross,hh,TRUE,USCB Puerto Rico gross hh,U.S. Census Bureau,,https://data.census.gov/table?q=gini+Puerto+Rico+2024
+Puerto Rico,2025,0.5306,0.0072,gross,hh,TRUE,USCB Puerto Rico gross hh,U.S. Census Bureau,,https://data.census.gov/table?q=gini+Puerto+Rico+2025
 Qatar,1988,0.379,,con,pc,,Park1995 Qatar con pc,Tabatabai 1996; Park 1995,110,http://www.ilo.org/public/libdoc/ilo/1996/96B09_403_engl.pdf
 Qatar,2007,0.411,,con,pc,,Shaban2016 Qatar con pc,Povcalnet; Shaban 2016,196,https://link.springer.com/chapter/10.1057/9781137554598_6
 Qatar,2013,0.404,,disp,oecdm,,MDPS Qatar disp oecdm,Ministry of Development Planning and Statistics Qatar 2014,43-3,http://www.mdps.gov.qa/en/statistics/Surveys/Household_Expenditure_Eng.pdf
@@ -2830,6 +2833,7 @@ Uruguay,2021,0.386,,disp,pc,FALSE,Instituto Nacional de Estadistica Uruguay disp
 Uruguay,2022,0.389,,disp,pc,FALSE,Instituto Nacional de Estadistica Uruguay disp pc 2,Instituto Nacional de Estadistica Uruguay 2021,,https://www5.ine.gub.uy/documents/DemografíayEESS/HTML/ECH/Pobreza/2023/Desigualdad_informe-2023.html
 Uruguay,2023,0.417,,disp,pc,FALSE,Instituto Nacional de Estadistica Uruguay disp pc 2,Instituto Nacional de Estadistica Uruguay 2021,,https://www5.ine.gub.uy/documents/DemografíayEESS/HTML/ECH/Pobreza/2024/Desigualdad_informe-2024.html
 Uruguay,2024,0.405,,disp,pc,FALSE,Instituto Nacional de Estadistica Uruguay disp pc 2,Instituto Nacional de Estadistica Uruguay 2021,,https://www5.ine.gub.uy/documents/DemografíayEESS/HTML/ECH/Pobreza/2024/Desigualdad_informe-2024.html
+Uruguay,2024,0.404,,disp,pc,FALSE,Instituto Nacional de Estadistica Uruguay disp pc 2,Instituto Nacional de Estadistica Uruguay 2021,,https://www5.ine.gub.uy/documents/DemografíayEESS/HTML/ECH/Pobreza/2025/Informe%20distribución%20del%20ingreso%20Año%202025.html
 USSR,1980,0.29,,gross,pc,,AG1993 USSR gross pc,Tabatabai 1996; Alexeev and Gaddy 1993,122,http://www.ilo.org/public/libdoc/ilo/1996/96B09_403_engl.pdf
 USSR,1980,0.245,,gross,pc,FALSE,AM1992 USSR gross pc,Atkinson and Micklewright 1992,UI1,https://books.google.com/books?id=zaL4CGdjOkUC
 USSR,1985,0.284,,gross,pc,,AG1993 USSR gross pc,Tabatabai 1996; Alexeev and Gaddy 1993,122,http://www.ilo.org/public/libdoc/ilo/1996/96B09_403_engl.pdf
