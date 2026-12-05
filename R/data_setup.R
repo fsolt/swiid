@@ -952,7 +952,7 @@ geostat <- read_csv("data-raw/geostat.csv", skip = 2, col_types = "ccccccc") %>%
 # Statbank Greenland (automated)
 greenland_link <- "https://bank.stat.gl:443/api/v1/en/Greenland/IN/IN40/INXIU101.px"
 greenland <- pxweb_get_data(url = greenland_link,
-                            pxweb_query(list(indicator = c('0'),
+                            pxweb_query(list(indicator = c('GINI'),
                                              time = c('*')))) %>%
   janitor::clean_names() %>% 
   transmute(country = "Greenland",
