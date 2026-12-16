@@ -1,6 +1,6 @@
 From: postbox@lisdatacenter.org
-Subject: job 1506232 fr
-Date: September 27, 2026 at 6:31:18 PM CDT
+Subject: job 1525378 fr
+Date: December 16, 2026 at 10:29:05 AM CST
 To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
@@ -838,6 +838,6 @@ fr22h,con_ae,NaN,NA,100
 > 
 > proc.time()
     user   system  elapsed 
-1290.583    2.109 1301.493 
+1308.290    1.963 1322.873 
 
 

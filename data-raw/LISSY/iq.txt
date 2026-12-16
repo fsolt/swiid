@@ -1,6 +1,6 @@
 From: postbox@lisdatacenter.org
-Subject: job 1506278 iq
-Date: September 27, 2026 at 10:37:10 AM CDT
+Subject: job 1525443 iq
+Date: December 16, 2026 at 11:16:35 AM CST
 To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
@@ -208,6 +208,6 @@ iq12h,con_ae,0.4615,0.005,200
 > 
 > proc.time()
    user  system elapsed 
- 36.464   0.500  38.928 
+ 34.463   0.490  36.138 
 
 

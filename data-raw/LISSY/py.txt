@@ -1,6 +1,6 @@
 From: postbox@lisdatacenter.org
-Subject: job 1506212 py
-Date: September 27, 2026 at 5:48:58 PM CDT
+Subject: job 1525338 py
+Date: December 16, 2026 at 9:29:51 AM CST
 To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
@@ -712,6 +712,6 @@ py24h,con_ae,NaN,NA,320
 > 
 > proc.time()
    user  system elapsed 
-228.673   0.522 231.877 
+226.563   0.470 229.281 
 
 

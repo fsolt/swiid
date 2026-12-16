@@ -1,6 +1,6 @@
 From: postbox@lisdatacenter.org
-Subject: job 1506268 kr
-Date: September 27, 2026 at 10:24:42 AM CDT
+Subject: job 1525429 kr
+Date: December 16, 2026 at 11:04:22 AM CST
 To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
@@ -397,6 +397,6 @@ kr21h,con_ae,0.2441,0.0018,110
 > 
 > proc.time()
    user  system elapsed 
-144.254   0.462 147.343 
+142.909   0.494 145.472 
 
 

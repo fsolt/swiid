@@ -1,6 +1,6 @@
 From: postbox@lisdatacenter.org
-Subject: job 1506282 so
-Date: September 27, 2026 at 10:42:33 AM CDT
+Subject: job 1525450 so
+Date: December 16, 2026 at 11:22:12 AM CST
 To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
@@ -167,6 +167,6 @@ Loading required package: readstata13
 > 
 > proc.time()
    user  system elapsed 
-  0.401   0.039   0.461 
+  0.417   0.035   0.509 
 
 

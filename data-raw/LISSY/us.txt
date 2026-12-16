@@ -1,6 +1,6 @@
 From: postbox@lisdatacenter.org
-Subject: job 1506213 us
-Date: September 27, 2026 at 6:41:13 PM CDT
+Subject: job 1525340 us
+Date: December 16, 2026 at 10:23:57 AM CST
 To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
@@ -1465,9 +1465,30 @@ us24h,con_sqrt,NaN,NA,120
 us24h,con_pc,NaN,NA,120
 us24h,con_oecdm,NaN,NA,120
 us24h,con_ae,NaN,NA,120
+[1] "Loading dataset us25h..."
+us25h,market_hh,0.5856,0.002,120
+us25h,market_sqrt,0.5296,0.0026,120
+us25h,market_pc,0.5487,0.0023,120
+us25h,market_oecdm,0.532,0.0025,120
+us25h,market_ae,0.5367,0.0024,120
+us25h,gross_hh,0.482,0.0021,120
+us25h,gross_sqrt,0.4425,0.0023,120
+us25h,gross_pc,0.4604,0.0021,120
+us25h,gross_oecdm,0.4435,0.0021,120
+us25h,gross_ae,0.4477,0.0024,120
+us25h,disp_hh,0.4419,0.0021,120
+us25h,disp_sqrt,0.3985,0.0018,120
+us25h,disp_pc,0.4198,0.002,120
+us25h,disp_oecdm,0.3995,0.0022,120
+us25h,disp_ae,0.4046,0.0018,120
+us25h,con_hh,NaN,NA,120
+us25h,con_sqrt,NaN,NA,120
+us25h,con_pc,NaN,NA,120
+us25h,con_oecdm,NaN,NA,120
+us25h,con_ae,NaN,NA,120
 > 
 > proc.time()
     user   system  elapsed 
-3346.289    4.733 3375.783 
+3316.064    4.564 3345.140 
 
 

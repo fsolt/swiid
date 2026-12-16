@@ -1,6 +1,6 @@
 From: postbox@lisdatacenter.org
-Subject: job 1506218 at
-Date: September 27, 2026 at 5:50:15 PM CDT
+Subject: job 1525354 at
+Date: December 16, 2026 at 9:44:02 AM CST
 To: fsolt@mac.com
 
 ############################### NOTICE TO USERS ###############################
@@ -584,21 +584,21 @@ at15h,con_pc,NaN,NA,110
 at15h,con_oecdm,NaN,NA,110
 at15h,con_ae,NaN,NA,110
 [1] "Loading dataset at16h..."
-at16h,market_hh,0.5879,0.0054,110
-at16h,market_sqrt,0.5047,0.0071,110
-at16h,market_pc,0.5324,0.0055,110
-at16h,market_oecdm,0.5062,0.0064,110
-at16h,market_ae,0.5143,0.0062,110
-at16h,gross_hh,0.393,0.0043,110
+at16h,market_hh,0.5878,0.0057,110
+at16h,market_sqrt,0.5046,0.0066,110
+at16h,market_pc,0.5322,0.0063,110
+at16h,market_oecdm,0.5061,0.0064,110
+at16h,market_ae,0.5142,0.0065,110
+at16h,gross_hh,0.393,0.005,110
 at16h,gross_sqrt,0.3318,0.0059,110
-at16h,gross_pc,0.3531,0.0054,110
-at16h,gross_oecdm,0.3285,0.0056,110
-at16h,gross_ae,0.334,0.0052,110
-at16h,disp_hh,0.3517,0.004,110
-at16h,disp_sqrt,0.2852,0.0055,110
-at16h,disp_pc,0.3103,0.0055,110
-at16h,disp_oecdm,0.2804,0.0051,110
-at16h,disp_ae,0.287,0.0052,110
+at16h,gross_pc,0.353,0.0055,110
+at16h,gross_oecdm,0.3285,0.0054,110
+at16h,gross_ae,0.3339,0.0051,110
+at16h,disp_hh,0.3517,0.0046,110
+at16h,disp_sqrt,0.2852,0.0065,110
+at16h,disp_pc,0.3103,0.0053,110
+at16h,disp_oecdm,0.2804,0.006,110
+at16h,disp_ae,0.287,0.0056,110
 at16h,con_hh,NaN,NA,110
 at16h,con_sqrt,NaN,NA,110
 at16h,con_pc,NaN,NA,110
@@ -608,16 +608,16 @@ at16h,con_ae,NaN,NA,110
 at17h,market_hh,0.5756,0.0054,110
 at17h,market_sqrt,0.4904,0.0067,110
 at17h,market_pc,0.5171,0.0064,110
-at17h,market_oecdm,0.49,0.0062,110
+at17h,market_oecdm,0.49,0.0064,110
 at17h,market_ae,0.4981,0.0065,110
-at17h,gross_hh,0.387,0.0045,110
-at17h,gross_sqrt,0.3226,0.0052,110
-at17h,gross_pc,0.3424,0.005,110
-at17h,gross_oecdm,0.3175,0.005,110
-at17h,gross_ae,0.3228,0.0049,110
+at17h,gross_hh,0.387,0.0046,110
+at17h,gross_sqrt,0.3226,0.0053,110
+at17h,gross_pc,0.3424,0.0051,110
+at17h,gross_oecdm,0.3175,0.0051,110
+at17h,gross_ae,0.3228,0.005,110
 at17h,disp_hh,0.3463,0.0044,110
 at17h,disp_sqrt,0.2768,0.0043,110
-at17h,disp_pc,0.3001,0.0043,110
+at17h,disp_pc,0.3001,0.0044,110
 at17h,disp_oecdm,0.2702,0.0045,110
 at17h,disp_ae,0.2763,0.0044,110
 at17h,con_hh,NaN,NA,110
@@ -626,40 +626,40 @@ at17h,con_pc,NaN,NA,110
 at17h,con_oecdm,NaN,NA,110
 at17h,con_ae,NaN,NA,110
 [1] "Loading dataset at18h..."
-at18h,market_hh,0.575,0.0053,110
-at18h,market_sqrt,0.4992,0.0069,110
-at18h,market_pc,0.5303,0.0074,110
-at18h,market_oecdm,0.5008,0.0067,110
-at18h,market_ae,0.5101,0.0066,110
-at18h,gross_hh,0.3847,0.0056,110
-at18h,gross_sqrt,0.3249,0.0065,110
-at18h,gross_pc,0.3507,0.0047,110
-at18h,gross_oecdm,0.3221,0.0056,110
-at18h,gross_ae,0.3291,0.005,110
-at18h,disp_hh,0.3467,0.0054,110
-at18h,disp_sqrt,0.2805,0.0056,110
-at18h,disp_pc,0.3101,0.0054,110
-at18h,disp_oecdm,0.2761,0.0068,110
-at18h,disp_ae,0.2843,0.0058,110
+at18h,market_hh,0.5749,0.0061,110
+at18h,market_sqrt,0.4991,0.0076,110
+at18h,market_pc,0.5303,0.0061,110
+at18h,market_oecdm,0.5008,0.0064,110
+at18h,market_ae,0.5101,0.0073,110
+at18h,gross_hh,0.3847,0.0049,110
+at18h,gross_sqrt,0.3249,0.0061,110
+at18h,gross_pc,0.3507,0.0057,110
+at18h,gross_oecdm,0.322,0.0066,110
+at18h,gross_ae,0.3291,0.0055,110
+at18h,disp_hh,0.3467,0.0053,110
+at18h,disp_sqrt,0.2805,0.0068,110
+at18h,disp_pc,0.3101,0.0056,110
+at18h,disp_oecdm,0.2761,0.0054,110
+at18h,disp_ae,0.2843,0.0061,110
 at18h,con_hh,NaN,NA,110
 at18h,con_sqrt,NaN,NA,110
 at18h,con_pc,NaN,NA,110
 at18h,con_oecdm,NaN,NA,110
 at18h,con_ae,NaN,NA,110
 [1] "Loading dataset at19h..."
-at19h,market_hh,0.5689,0.0059,110
+at19h,market_hh,0.5689,0.006,110
 at19h,market_sqrt,0.4924,0.0073,110
-at19h,market_pc,0.5234,0.0062,110
-at19h,market_oecdm,0.4942,0.0074,110
-at19h,market_ae,0.5033,0.0065,110
+at19h,market_pc,0.5234,0.0061,110
+at19h,market_oecdm,0.4942,0.0075,110
+at19h,market_ae,0.5033,0.0066,110
 at19h,gross_hh,0.3795,0.0046,110
-at19h,gross_sqrt,0.3206,0.0048,110
+at19h,gross_sqrt,0.3206,0.0049,110
 at19h,gross_pc,0.3472,0.0052,110
 at19h,gross_oecdm,0.3184,0.0054,110
 at19h,gross_ae,0.3254,0.0052,110
-at19h,disp_hh,0.3398,0.004,110
+at19h,disp_hh,0.3398,0.0039,110
 at19h,disp_sqrt,0.2746,0.0047,110
-at19h,disp_pc,0.304,0.0047,110
+at19h,disp_pc,0.304,0.0046,110
 at19h,disp_oecdm,0.2709,0.0038,110
 at19h,disp_ae,0.2787,0.0044,110
 at19h,con_hh,NaN,NA,110
@@ -669,19 +669,19 @@ at19h,con_oecdm,NaN,NA,110
 at19h,con_ae,NaN,NA,110
 [1] "Loading dataset at20h..."
 at20h,market_hh,0.5775,0.0054,110
-at20h,market_sqrt,0.4994,0.006,110
+at20h,market_sqrt,0.4994,0.0061,110
 at20h,market_pc,0.5283,0.0064,110
 at20h,market_oecdm,0.5003,0.0066,110
 at20h,market_ae,0.5088,0.006,110
 at20h,gross_hh,0.3761,0.0042,110
 at20h,gross_sqrt,0.3163,0.0049,110
-at20h,gross_pc,0.3404,0.0046,110
-at20h,gross_oecdm,0.3132,0.005,110
+at20h,gross_pc,0.3404,0.0047,110
+at20h,gross_oecdm,0.3132,0.0051,110
 at20h,gross_ae,0.3193,0.0047,110
 at20h,disp_hh,0.3387,0.004,110
 at20h,disp_sqrt,0.2719,0.0043,110
 at20h,disp_pc,0.2984,0.0041,110
-at20h,disp_oecdm,0.2673,0.0047,110
+at20h,disp_oecdm,0.2673,0.0048,110
 at20h,disp_ae,0.2739,0.0038,110
 at20h,con_hh,NaN,NA,110
 at20h,con_sqrt,NaN,NA,110
@@ -697,13 +697,13 @@ at21h,market_ae,0.5109,0.0059,110
 at21h,gross_hh,0.3831,0.0046,110
 at21h,gross_sqrt,0.3254,0.005,110
 at21h,gross_pc,0.3499,0.0056,110
-at21h,gross_oecdm,0.3235,0.0054,110
+at21h,gross_oecdm,0.3235,0.0053,110
 at21h,gross_ae,0.3296,0.0053,110
 at21h,disp_hh,0.3462,0.0045,110
 at21h,disp_sqrt,0.281,0.0056,110
 at21h,disp_pc,0.3085,0.0049,110
 at21h,disp_oecdm,0.2779,0.0053,110
-at21h,disp_ae,0.2846,0.0061,110
+at21h,disp_ae,0.2846,0.006,110
 at21h,con_hh,NaN,NA,110
 at21h,con_sqrt,NaN,NA,110
 at21h,con_pc,NaN,NA,110
@@ -711,7 +711,7 @@ at21h,con_oecdm,NaN,NA,110
 at21h,con_ae,NaN,NA,110
 [1] "Loading dataset at22h..."
 at22h,market_hh,0.5764,0.0055,110
-at22h,market_sqrt,0.4924,0.0057,110
+at22h,market_sqrt,0.4924,0.0056,110
 at22h,market_pc,0.5203,0.0073,110
 at22h,market_oecdm,0.4933,0.0065,110
 at22h,market_ae,0.5015,0.0069,110
@@ -724,7 +724,7 @@ at22h,disp_hh,0.3543,0.0045,110
 at22h,disp_sqrt,0.2831,0.0049,110
 at22h,disp_pc,0.3055,0.0058,110
 at22h,disp_oecdm,0.2776,0.0052,110
-at22h,disp_ae,0.283,0.0054,110
+at22h,disp_ae,0.283,0.0055,110
 at22h,con_hh,NaN,NA,110
 at22h,con_sqrt,NaN,NA,110
 at22h,con_pc,NaN,NA,110
@@ -732,28 +732,49 @@ at22h,con_oecdm,NaN,NA,110
 at22h,con_ae,NaN,NA,110
 [1] "Loading dataset at23h..."
 at23h,market_hh,0.5764,0.0055,110
-at23h,market_sqrt,0.4918,0.0067,110
-at23h,market_pc,0.5194,0.0062,110
-at23h,market_oecdm,0.4927,0.0067,110
+at23h,market_sqrt,0.4918,0.0068,110
+at23h,market_pc,0.5194,0.0063,110
+at23h,market_oecdm,0.4927,0.0066,110
 at23h,market_ae,0.5007,0.0069,110
 at23h,gross_hh,0.3857,0.005,110
 at23h,gross_sqrt,0.3226,0.0055,110
 at23h,gross_pc,0.3446,0.0058,110
-at23h,gross_oecdm,0.3195,0.0058,110
+at23h,gross_oecdm,0.3195,0.0057,110
 at23h,gross_ae,0.325,0.0053,110
-at23h,disp_hh,0.356,0.0059,110
+at23h,disp_hh,0.356,0.0058,110
 at23h,disp_sqrt,0.2845,0.0063,110
 at23h,disp_pc,0.3086,0.006,110
 at23h,disp_oecdm,0.2801,0.0065,110
-at23h,disp_ae,0.2859,0.0068,110
+at23h,disp_ae,0.2859,0.0067,110
 at23h,con_hh,NaN,NA,110
 at23h,con_sqrt,NaN,NA,110
 at23h,con_pc,NaN,NA,110
 at23h,con_oecdm,NaN,NA,110
 at23h,con_ae,NaN,NA,110
+[1] "Loading dataset at24h..."
+at24h,market_hh,0.5824,0.006,110
+at24h,market_sqrt,0.4972,0.007,110
+at24h,market_pc,0.5255,0.0074,110
+at24h,market_oecdm,0.4966,0.0067,110
+at24h,market_ae,0.5053,0.0075,110
+at24h,gross_hh,0.3861,0.0056,110
+at24h,gross_sqrt,0.3228,0.0055,110
+at24h,gross_pc,0.3446,0.0057,110
+at24h,gross_oecdm,0.3177,0.006,110
+at24h,gross_ae,0.3236,0.0067,110
+at24h,disp_hh,0.3515,0.0053,110
+at24h,disp_sqrt,0.2796,0.0063,110
+at24h,disp_pc,0.3028,0.0064,110
+at24h,disp_oecdm,0.2728,0.0064,110
+at24h,disp_ae,0.2788,0.0061,110
+at24h,con_hh,NaN,NA,110
+at24h,con_sqrt,NaN,NA,110
+at24h,con_pc,NaN,NA,110
+at24h,con_oecdm,NaN,NA,110
+at24h,con_ae,NaN,NA,110
 > 
 > proc.time()
    user  system elapsed 
-208.861   0.354 211.189 
+221.950   0.354 224.838 
 
 
