@@ -1450,7 +1450,7 @@ ssb <- pxweb_get_data(url = "https://data.ssb.no/api/v0/en/table/07756/",
 
 # DGEEC Paraguay (archived; update fs_data_added)
 # https://www.ine.gov.py > ESTÁDISTICA POR TEMA > Ingresos
-dgeec_link <- "https://web.archive.org/web/20230420113835/https://www.ine.gov.py/assets/documento/84ccaIngresos_indicadores%20de%20desigualdad_py_EPH%201997-98_2021.xls"
+dgeec_link <- "https://github.com/fsolt/swiid/raw/refs/heads/master/data-raw/dgeec.xls"
 
 download.file(dgeec_link, "data-raw/dgeec.xls")
 

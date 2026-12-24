@@ -1,7 +1,7 @@
 library(tidyverse)
 library(cmdstanr)
 
-version <- "9_92"
+version <- "9_93"
 ver <- str_replace(version, "_", "")
 
 load("data/ineq.rda")
